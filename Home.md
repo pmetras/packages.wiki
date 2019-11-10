@@ -20,11 +20,14 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - random: https://github.com/oprypin/nim-random
     - sysrandom: https://github.com/euantorano/sysrandom.nim
   * Maths
-    - numericalnim: https://github.com/HugoGranstrom/numericalnim/
+    * Numerical methods
+      - numericalnim: https://github.com/HugoGranstrom/numericalnim/
     * Tensors, matrix
       - neo: https://unicredit.github.io/neo/
     * Statistics
       - alea: https://github.com/unicredit/alea
+    * Sets
+      - isl: https://github.com/mratsim/nim-isl
     * Miscellaneous
       - stint: https://github.com/status-im/nim-stint
       - seqmath: https://github.com/jlp765/seqmath
@@ -61,6 +64,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - ract_packer: https://github.com/yglukhov/rect_packer
     - cdt: https://github.com/StefanSalewski/cdt
     - RTree: https://github.com/StefanSalewski/RTree
+
 
 * Text
   * Text algorithms
@@ -182,6 +186,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   * REPL, scripting
     - nimr: https://github.com/Jeff-Ciesielski/nimr
     - nimcr: https://github.com/PMunch/nimcr
+    - INim: https://github.com/AndreiRegiani/INim
   * Benchmarking
     - criterion: https://github.com/LemonBoy/criterion.nim
     - nimbench: https://github.com/ivankoster/nimbench
@@ -355,6 +360,8 @@ A common problem with Nim is finding packages as the search feature in Nimble is
       - ggplotnim: https://github.com/Vindaar/ggplotnim
       - nim-plotly: https://github.com/brentp/nim-plotly
       - matplotnim: https://github.com/ruivieira/matplotnim
+      - gnuplotnim: https://github.com/dvolk/gnuplot.nim
+      - graph: https://github.com/stisa/graph
     * Formats: PDF, Tex, RST, ePub...
   * Editor
     - NEd: https://github.com/StefanSalewski/NEd
@@ -427,3 +434,5 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   * Science
     - @see: Algorithms > Graphics algorithms
     - units: https://github.com/Udiknedormin/NimUnits
+  * Astronomy
+    - orbits: https://github.com/treeform/orbits
