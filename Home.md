@@ -357,6 +357,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
       - matplotnim: https://github.com/ruivieira/matplotnim
     * Formats: PDF, Tex, RST, ePub...
   * Editor
+    - NEd: https://github.com/StefanSalewski/NEd
 
 
 * Well supported external binding
@@ -376,11 +377,13 @@ A common problem with Nim is finding packages as the search feature in Nimble is
       - tinamou: https://github.com/Double-oxygeN/tinamou
     * Framework
       - c4: https://github.com/c0ntribut0r/cat-400
+    * Games
+      - nim-chess4: https://github.com/StefanSalewski/nim-chess4
     * Emulation
       - nimes: https://github.com/def-/nimes
     * Miscellaneous games
       - nasher: https://github.com/squattingmonk/nasher.nim
-      neverwinter: https://github.com/niv/neverwinter.nim
+      - neverwinter: https://github.com/niv/neverwinter.nim
   * Geographic
   * Mathematics
     - ski: https://github.com/jiro4989/ski
